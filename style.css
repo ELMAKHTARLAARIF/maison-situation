@@ -25,12 +25,10 @@ body{
     display: flex;
     justify-content: space-between;
       gap: 40px;
-      text-decoration: none;
-}.navbar-content ul li a{
-    text-decoration: none;
+         list-style: none;
 }
 .navbar-content ul li {
-    text-decoration: none;
+    list-style: none;
     font-size: 20px;
     color: black;
 }
